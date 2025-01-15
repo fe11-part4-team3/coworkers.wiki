@@ -45,6 +45,8 @@
 
 ## 컨벤션
 
+### 코드 컨벤션
+
 **JSX 컴포넌트 🧩**
 * 파스칼 케이스 사용
 * 컴포넌트 종류에 따른 명명:
@@ -69,19 +71,21 @@
 * 예: getProductItems(), setCommentContent(), checkInputValid()
 
 
-핸들러 🔧
+### 네이밍 컨벤션
+
+**핸들러 🔧**
 * 카멜 케이스 사용
 * 명명 패턴: handle + 이벤트 + 명사/형용사
 * 예 : handleClickButton, handleSubmitForm
 
-TypeScript 관련 🔵
+**TypeScript 관련 🔵**
 * 인터페이스: I 접두사 + 파스칼 케이스 (예: IProduct)
 * 타입: 파스칼 케이스 (예: ProductType)
 * 제네릭: 대문자 한 글자 또는 설명적인 파스칼 케이스 (예: T, TData)
 * 주로 사용하는 문자 : T(type) > U > V > W
 * 특정 의미를 가진 문자 : K(Key), V(Value), E(Element), N(Number)
 
-Next.js App Router 특정 명명 🔷
+**Next.js App Router 특정 명명 🔷**
 * 레이아웃 함수: Layout
 * 페이지 함수: Page
 * 로딩 UI: loading
